@@ -19,6 +19,10 @@ Once you have retrieved the API key & secret, you can make a request to authenti
 | ---| --- | --- | --- | --- |
 | `/authorize` | `POST` | api_key & api_secret | - | Success: `{token:***}`, Error: `{error:"Error message"}`
 
+Sample request using Postman:
+
+![](https://storage.googleapis.com/morphl-docs/model-publishers-churning-users/api-authorize.png)
+
 ### 2) Retrieving Predictions 
 
 Once a JWT has been retrieved using the `/authorize` endpoint, you can make requests to API endpoints that are responsible for returning predictions.
@@ -33,3 +37,7 @@ In the above table:
 - **<client_id>** is the Google Analytics Client ID (ex. `GAxxxx.xxxx` format);
 - **&lt;token&gt;** is the JWT returned by the `/authorize` endpoint;
 - **&lt;probability&gt;** is a floating point number between 0 and 1 that represents the probability that the respective Client ID will churn. 
+
+Sample request using Postman:
+
+![](https://storage.googleapis.com/morphl-docs/model-publishers-churning-users/api-get-prediction.png)
