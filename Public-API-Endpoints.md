@@ -2,7 +2,7 @@ Welcome to the MorphL - Churning Users API wiki!
 
 Below you can find the documentation for authenticating and retrieving predictions from the API endpoints.
 
-All API paths are below are relative to your API domain name (ex. `mydomain.api.morphl.io`).
+All API paths described below are relative to your API domain name (ex. `mydomain.api.morphl.io`).
 
 ### 1) Authenticating 
 
