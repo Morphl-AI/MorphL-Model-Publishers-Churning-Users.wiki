@@ -27,9 +27,9 @@ Once a JWT has been retrieved using the `/authorize` endpoint, you can make requ
 
 | Endpoint | Request Type | Params |  Headers | Response (JSON) |
 | ---| --- | --- | --- | --- |
-| `/getprediction/<client_id>` | `GET` | - | `Authorization:<token>` | Success: `{result:<prediction>}`, Error: `{error:"Error message"}`
+| `/getprediction/<client_id>` | `GET` | - | `Authorization:<token>` | Success: `{prediction:{client_id:<client_id>, result:<probability>}}`<br/> Error: `{prediction:{client_id:<client_id>, error:"Error message"}}`
 
 In the above table:
 - **<client_id>** is the Google Analytics Client ID (ex. `GAxxxx.xxxx` format);
 - **&lt;token&gt;** is the JWT returned by the `/authorize` endpoint;
-- **&lt;prediction&gt;** is a floating point number between 0 and 1 that represents the probability that the respective Client ID will churn. 
+- **&lt;probability&gt;** is a floating point number between 0 and 1 that represents the probability that the respective Client ID will churn. 
