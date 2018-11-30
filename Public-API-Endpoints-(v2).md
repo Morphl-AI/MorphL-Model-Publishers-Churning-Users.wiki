@@ -15,9 +15,11 @@ export MORPHL_API_SECRET=sk_*******************
 
 Once you have retrieved the API key & secret, you can make a request to authenticate. In case of success, the API will return a **JSON response containing  a JWT (JSON Web Token)** that will be used for authorizing requests to other API endpoints.
 
-| Endpoint | Request Type | Params | Headers | Response (JSON) |
-| ---| --- | --- | --- | --- |
-| `/authorize` | `POST` | api_key & api_secret | - | Success: `{token:***}`, Error: `{error:"Error message"}`
+```POST /authorize```
+
+| Params | Headers | Response (JSON) |
+| --- | --- | --- |
+| `api_key` & `api_secret` | - | Success: `{token:***}`, Error: `{error:"Error message"}`
 
 Sample request using Postman:
 
@@ -31,9 +33,15 @@ Once a JWT has been retrieved using the `/authorize` endpoint, you can make requ
 
 **Endpoint** ```GET /churning/getprediction/<client_id>```
 
-| Params |  Headers | Response (JSON) |
-| --- | --- | --- |
-| - | `Authorization:<token>` | Success: `{prediction:{client_id:<client_id>, prediction:<probability>},status:1}`<br/><br/> Error: `{status:0, error:"Error message"}`
+| Headers | Response (JSON) |
+| --- | --- |
+| `Authorization:<token>` | Success: ```{
+    prediction: {
+        client_id: ...,
+        prediction: ...
+    },
+    status: 1
+}```<br/><br/> Error: `{status:0, error:"Error message"}`
 
 In the above table:
 - **<client_id>** is the Google Analytics Client ID (ex. `GAxxxx.xxxx` format);
