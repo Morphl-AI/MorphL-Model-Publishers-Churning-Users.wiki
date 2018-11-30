@@ -35,13 +35,7 @@ Once a JWT has been retrieved using the `/authorize` endpoint, you can make requ
 
 | Headers | Success | Error |
 | --- | --- | --- |
-| `Authorization:<token>` | `{
-    prediction: {
-        client_id: ...,
-        prediction: ...
-    },
-    status: 1
-}` | `{status:0, error:"Error message"}`
+| `Authorization:<token>` | `{prediction:`<br/>`  {client_id: ..., prediction: ...},`<br/>`status: 1}` | `{status:0, error:"Error message"}`
 
 In the above table:
 - **<client_id>** is the Google Analytics Client ID (ex. `GAxxxx.xxxx` format);
