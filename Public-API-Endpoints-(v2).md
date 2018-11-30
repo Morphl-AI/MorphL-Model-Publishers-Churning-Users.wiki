@@ -48,9 +48,11 @@ Sample request using Postman:
 
 #### Predictions List
 
-| Endpoint | Request Type | Params |  Headers | Response (JSON) |
-| ---| --- | --- | --- | --- |
-| `/churning/getpredictions` | `GET` | page (optional) | `Authorization:<token>` | Success: `{predictions:[{client_id:<client_id>, prediction:<probability>},...],next_paging_state:<page_token>, status:1}`<br/><br/> Error: `{status:0, error:"Error message"}`
+`GET /churning/getpredictions`
+
+| Params |  Headers | Success | Error |
+| ---| --- | --- | --- |
+| page (optional) | `Authorization:<token>` | `{predictions:[{client_id:<client_id>, prediction:<probability>},...],next_paging_state:<page_token>, status:1}` | `{status:0, error:"Error message"}`
 
 The endpoints retrieves 100 predictions at a time.
 
