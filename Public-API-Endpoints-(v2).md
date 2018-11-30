@@ -25,7 +25,7 @@ Sample request using Postman:
 
 ### 2) Retrieving Predictions 
 
-Once a JWT has been retrieved using the `/authorize` endpoint, you can make requests to API endpoints that are responsible for returning predictions.
+Once a JWT has been retrieved using the `/authorize` endpoint, you can make requests to API endpoints that are responsible for returning predictions. If an invalid JWT is used, the endpoints will return an error with a `401 Unauthorized` HTTP status code.
 
 #### Single Prediction Based on Client ID
 
@@ -40,7 +40,7 @@ In the above table:
 
 Sample request using Postman:
 
-![](https://storage.googleapis.com/morphl-docs/model-publishers-churning-users/api-get-prediction.png)
+![](https://storage.googleapis.com/morphl-docs/model-publishers-churning-users/api-get-prediction2.png)
 
 #### Predictions List
 
@@ -58,4 +58,22 @@ In the above table:
 
 Sample request using Postman:
 
-![](https://storage.googleapis.com/morphl-docs/model-publishers-churning-users/api-get-prediction.png)
+![](https://storage.googleapis.com/morphl-docs/model-publishers-churning-users/api-get-predictions.png)
+
+#### Predictions Statistics
+
+This endpoint retrieves statistics about the number of predictions that have been generated and model training scores.
+
+| Endpoint | Request Type | Params |  Headers | Response (JSON) |
+| ---| --- | --- | --- | --- |
+| `/churning/getpredictionstatistics ` | `GET` | - | `Authorization:<token>` | Success: `{model_statistics:[{loss:<loss>, accuracy:<acc>,day_as_str:<date>},...],churned:<churned>, not_churned:<not_churned>,predictions:<no_predictions>, status:1}`<br/><br/> Error: `{status:0, error:"Error message"}}`
+
+In the above table:
+- **`model_statistics`** is a list of the model trainings, with an associated date (`&lt;day_as_str&gt;`) and scores (`&lt;loss&gt;` and `&lt;acc&gt;`)
+- **&lt;predictions&gt;** is the total number of generated predictions
+- **&lt;churned&gt;** is the total number of generated predictions where the churn probability is greater than 0.5
+- **&lt;not_churned&gt;** is the total number of generated predictions where the churn probability is lower than 0.5
+
+Sample request using Postman:
+
+![](https://storage.googleapis.com/morphl-docs/model-publishers-churning-users/api-predictions-stats.png)
