@@ -74,7 +74,7 @@ This endpoint retrieves statistics about the number of predictions that have bee
 
 | Params |  Headers | Success | Error |
 | --- | --- | --- | --- |
-| - | `Authorization:<token>` | `{model_statistics:[{loss:<loss>, accuracy:<acc>,day_as_str:<date>},...],churned:<churned>, not_churned:<not_churned>,predictions:<no_predictions>, status:1}` | `{status:0, error:"Error message"}}`
+| - | `Authorization:<token>` | `{model_statistics:[{loss:<loss>, accuracy:<acc>,day_as_str:<date>},...],churned:<churned>, not_churned:<not_churned>,predictions:<no_predictions>, status:1}` | `{status:0, error:"Error message"}`
 
 In the above table:
 - **&lt;token&gt;** is the JWT returned by the `/authorize` endpoint;
