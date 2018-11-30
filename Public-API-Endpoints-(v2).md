@@ -31,17 +31,17 @@ Once a JWT has been retrieved using the `/authorize` endpoint, you can make requ
 
 #### Single Prediction Based on Client ID
 
-**Endpoint** ```GET /churning/getprediction/<client_id>```
+```GET /churning/getprediction/<client_id>```
 
-| Headers | Response (JSON) |
-| --- | --- |
-| `Authorization:<token>` | Success: ```{
+| Headers | Success | Error |
+| --- | --- | --- |
+| `Authorization:<token>` | ```{
     prediction: {
         client_id: ...,
         prediction: ...
     },
     status: 1
-}```<br/><br/> Error: `{status:0, error:"Error message"}`
+}``` | `{status:0, error:"Error message"}`
 
 In the above table:
 - **<client_id>** is the Google Analytics Client ID (ex. `GAxxxx.xxxx` format);
