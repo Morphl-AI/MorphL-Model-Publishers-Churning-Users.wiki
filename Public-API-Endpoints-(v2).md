@@ -17,9 +17,9 @@ export MORPHL_API_SECRET=sk_*******************
 
 Once you have retrieved the API key & secret, you can make a request to authenticate. In case of success, the API will return a **JSON response containing  a JWT (JSON Web Token)** that will be used for authorizing requests to other API endpoints.
 
-| Params | Headers | Response (JSON) |
-| --- | --- | --- |
-| `api_key` & `api_secret` | - | Success: `{token:***}`<br/> Error: `{error:"Error message"}`
+| Params | Headers | Success | Error |
+| --- | --- | --- | --- |
+| `api_key` & `api_secret` | - | `{token:***}` | `{error:"Error message"}`
 
 Sample request using Postman:
 
