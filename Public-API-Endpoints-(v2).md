@@ -41,3 +41,21 @@ In the above table:
 Sample request using Postman:
 
 ![](https://storage.googleapis.com/morphl-docs/model-publishers-churning-users/api-get-prediction.png)
+
+#### Predictions List
+
+| Endpoint | Request Type | Params |  Headers | Response (JSON) |
+| ---| --- | --- | --- | --- |
+| `/churning/getpredictions` | `GET` | - | `Authorization:<token>` | Success: `{predictions:[{client_id:<client_id>, prediction:<probability>},...],next_paging_state:<page_token>, status:1}`<br/><br/> Error: `{status:0, error:"Error message"}}`
+
+The endpoints retrieves 100 predictions at a time.
+
+In the above table:
+- **<client_id>** is a Google Analytics Client ID (ex. `GAxxxx.xxxx` format);
+- **&lt;token&gt;** is the JWT returned by the `/authorize` endpoint;
+- **&lt;probability&gt;** is a floating point number between 0 and 1 that represents the probability that the respective Client ID will churn. 
+- **&lt;page_token&gt;** is a pagination token that can be sent as a GET param (?page=<page_token>) to retrieve the next page of predictions.
+
+Sample request using Postman:
+
+![](https://storage.googleapis.com/morphl-docs/model-publishers-churning-users/api-get-prediction.png)
