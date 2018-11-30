@@ -19,7 +19,7 @@ Once you have retrieved the API key & secret, you can make a request to authenti
 
 | Params | Headers | Response (JSON) |
 | --- | --- | --- |
-| `api_key` & `api_secret` | - | Success: `{token:***}`, Error: `{error:"Error message"}`
+| `api_key` & `api_secret` | - | Success: `{token:***}`<br/> Error: `{error:"Error message"}`
 
 Sample request using Postman:
 
