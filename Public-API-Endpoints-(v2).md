@@ -40,7 +40,7 @@ In the above table:
 
 Sample request using Postman:
 
-![](https://storage.googleapis.com/morphl-docs/model-publishers-churning-users/api-get-prediction2.png)
+![](https://storage.googleapis.com/morphl-docs/model-publishers-churning-users/api-get-prediction-2.jpg)
 
 #### Predictions List
 
@@ -51,14 +51,14 @@ Sample request using Postman:
 The endpoints retrieves 100 predictions at a time.
 
 In the above table:
-- **<client_id>** is a Google Analytics Client ID (ex. `GAxxxx.xxxx` format);
 - **&lt;token&gt;** is the JWT returned by the `/authorize` endpoint;
+- **<client_id>** is a Google Analytics Client ID (ex. `GAxxxx.xxxx` format);
 - **&lt;probability&gt;** is a floating point number between 0 and 1 that represents the probability that the respective Client ID will churn. 
 - **&lt;page_token&gt;** is a pagination token that can be sent as a GET param (?page=<page_token>) to retrieve the next page of predictions.
 
 Sample request using Postman:
 
-![](https://storage.googleapis.com/morphl-docs/model-publishers-churning-users/api-get-predictions.png)
+![](https://storage.googleapis.com/morphl-docs/model-publishers-churning-users/api-get-predictions.jpg)
 
 #### Predictions Statistics
 
@@ -69,6 +69,7 @@ This endpoint retrieves statistics about the number of predictions that have bee
 | `/churning/getpredictionstatistics ` | `GET` | - | `Authorization:<token>` | Success: `{model_statistics:[{loss:<loss>, accuracy:<acc>,day_as_str:<date>},...],churned:<churned>, not_churned:<not_churned>,predictions:<no_predictions>, status:1}`<br/><br/> Error: `{status:0, error:"Error message"}}`
 
 In the above table:
+- **&lt;token&gt;** is the JWT returned by the `/authorize` endpoint;
 - **`model_statistics`** is a list of the model trainings, with an associated date (`&lt;day_as_str&gt;`) and scores (`&lt;loss&gt;` and `&lt;acc&gt;`)
 - **&lt;predictions&gt;** is the total number of generated predictions
 - **&lt;churned&gt;** is the total number of generated predictions where the churn probability is greater than 0.5
@@ -76,4 +77,4 @@ In the above table:
 
 Sample request using Postman:
 
-![](https://storage.googleapis.com/morphl-docs/model-publishers-churning-users/api-predictions-stats.png)
+![](https://storage.googleapis.com/morphl-docs/model-publishers-churning-users/api-predictions-stats.jpg)
