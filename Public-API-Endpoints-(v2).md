@@ -6,6 +6,8 @@ All API paths described below are relative to your API domain name (ex. `mydomai
 
 ### 1) Authenticating 
 
+```POST /authorize```
+
 During the [MorphL Orchestrator](https://github.com/Morphl-AI/MorphL-Orchestrator) setup, a random API key and API secret are generated. These can be retrieved from your Orchestrator instance, from the `/home/airflow/.morphl_secrets.sh` file:
 
 ```
@@ -14,8 +16,6 @@ export MORPHL_API_SECRET=sk_*******************
 ```
 
 Once you have retrieved the API key & secret, you can make a request to authenticate. In case of success, the API will return a **JSON response containing  a JWT (JSON Web Token)** that will be used for authorizing requests to other API endpoints.
-
-```POST /authorize```
 
 | Params | Headers | Response (JSON) |
 | --- | --- | --- |
