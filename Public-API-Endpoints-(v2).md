@@ -66,7 +66,7 @@ This endpoint retrieves statistics about the number of predictions that have bee
 
 | Endpoint | Request Type | Params |  Headers | Response (JSON) |
 | ---| --- | --- | --- | --- |
-| `/churning/<br/>getpredictionstatistics ` | `GET` | - | `Authorization:<token>` | Success: `{model_statistics:[{loss:<loss>, accuracy:<acc>,day_as_str:<date>},...],churned:<churned>, not_churned:<not_churned>,predictions:<no_predictions>, status:1}`<br/><br/> Error: `{status:0, error:"Error message"}}`
+| `/churning/`<br/>`getpredictionstatistics ` | `GET` | - | `Authorization:<token>` | Success: `{model_statistics:[{loss:<loss>, accuracy:<acc>,day_as_str:<date>},...],churned:<churned>, not_churned:<not_churned>,predictions:<no_predictions>, status:1}`<br/><br/> Error: `{status:0, error:"Error message"}}`
 
 In the above table:
 - **&lt;token&gt;** is the JWT returned by the `/authorize` endpoint;
