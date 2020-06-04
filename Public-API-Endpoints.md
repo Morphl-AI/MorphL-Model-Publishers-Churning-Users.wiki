@@ -23,7 +23,7 @@ Once you have retrieved the API key & secret, you can make a request to authenti
 
 Sample request using Postman:
 
-![](https://storage.googleapis.com/morphl-docs/model-publishers-churning-users/api-authorize.png)
+![](https://storage.googleapis.com/morphl-docs-community-edition/model-publishers-churning-users/api-authorize.png)
 
 ### 2) Retrieving Predictions 
 
@@ -44,7 +44,7 @@ In the above table:
 
 Sample request using Postman:
 
-![](https://storage.googleapis.com/morphl-docs/model-publishers-churning-users/api-get-prediction-2.jpg)
+![](https://storage.googleapis.com/morphl-docs-community-edition/model-publishers-churning-users/api-get-prediction-2.jpg)
 
 #### Predictions List
 
@@ -64,7 +64,7 @@ In the above table:
 
 Sample request using Postman:
 
-![](https://storage.googleapis.com/morphl-docs/model-publishers-churning-users/api-get-predictions.jpg)
+![](https://storage.googleapis.com/morphl-docs-community-edition/model-publishers-churning-users/api-get-predictions.jpg)
 
 #### Predictions Statistics
 
@@ -85,4 +85,4 @@ In the above table:
 
 Sample request using Postman:
 
-![](https://storage.googleapis.com/morphl-docs/model-publishers-churning-users/api-predictions-stats.jpg)
+![](https://storage.googleapis.com/morphl-docs-community-edition/model-publishers-churning-users/api-predictions-stats.jpg)
